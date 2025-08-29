@@ -1,0 +1,220 @@
+
+/* FONTES E CONFIGURAÇÕES GLOBAIS */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;700&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 1)), url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?q=80&w=2071&auto=format&fit=crop");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    font-family: 'Roboto', sans-serif; /* Fonte padrão para o corpo do texto */
+    color: #f0f0f0; /* Um branco suave para melhor leitura */
+    line-height: 1.6; /* Melhora a legibilidade dos parágrafos */
+}
+
+
+/* PÁGINA INICIAL (INDEX.HTML) */
+
+
+/* Cabeçalho de apresentação */
+.header-inicio {
+    text-align: center;
+    padding: 80px 20px 40px 20px;
+}
+
+.header-inicio h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.5rem; /* Tamanho grande para o nome */
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.header-inicio .subtitulo {
+    font-size: 1.2rem;
+    color: #5fa1fe; /* Azul claro do seu tema */
+    max-width: 600px;
+    margin: 0 auto; /* Centraliza o subtítulo */
+}
+
+/* Navegação principal */
+.nav-principal ul {
+    display: grid;
+    /* Em telas maiores, 4 colunas. Em telas menores, quebra para 2. */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px; /* Espaço entre os botões */
+    list-style-type: none; /* Remove os pontos da lista */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-principal a {
+    display: block; /* Faz o link ocupar todo o espaço do item da lista */
+    padding: 25px;
+    background-color: rgba(0, 101, 145, 0.6);
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 1px solid #54e1f8;
+    transition: all 0.3s ease;
+}
+
+.nav-principal a:hover {
+    background-color: #5fa1fe;
+    transform: translateY(-5px); /* Efeito de elevação */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Seção de resumo/sobre */
+.resumo-container {
+    max-width: 900px; /* Limita a largura para melhor leitura */
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #cccccc;
+}
+
+
+/* PÁGINAS INTERNAS (BIOGRAFIA, EDUCAÇÃO...) */
+
+
+/* Banner de título para as páginas */
+.header-pagina {
+    background-color: #004f59; /* Cor de destaque do tema */
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header-pagina h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+}
+
+/* Contêiner para o conteúdo de texto e imagens */
+.content-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+}
+
+.content-wrapper p {
+    font-size: 1.2rem;
+    color: #d1d1d1;
+    margin-bottom: 20px; /* Espaço entre parágrafos */
+    text-align: justify; /* Texto justificado para um visual mais limpo */
+}
+
+/* Estilo para imagens dentro das páginas de conteúdo */
+.content-wrapper img {
+    max-width: 100%; /* Garante que a imagem seja responsiva */
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0; /* Espaçamento vertical para a imagem */
+}
+
+/* Botão de voltar */
+.container-voltar {
+    text-align: center;
+    margin-top: 40px;
+    padding-bottom: 40px;
+}
+
+.botao-voltar {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #004f59;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #54e1f8;
+    transition: all 0.3s ease;
+}
+
+.botao-voltar:hover {
+    background-color: #5fa1fe;
+}
+
+
+
+/* FORMULÁRIO DE CONTATO */
+
+
+.form-container {
+    max-width: 700px;
+    margin: 0 auto; /* O header já tem margem, então não precisa aqui */
+    padding: 30px;
+    background-color: rgba(0, 101, 145, 0.6);
+    border: 1px solid #54e1f8;
+    border-radius: 8px;
+    backdrop-filter: blur(5px);
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 8px;
+    color: white;
+    text-align: left;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid #54e1f8;
+    border-radius: 5px;
+    color: #cffff2;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-container input:focus,
+.form-container textarea:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(84, 225, 248, 0.7);
+    border-color: #cffff2;
+}
+
+.form-container button[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #004f59;
+    color: white;
+    font-size: 1.2rem;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-container button[type="submit"]:hover {
+    background-color: #197791;
+    transform: translateY(-2px);
+}
