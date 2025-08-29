@@ -2,7 +2,12 @@
 /* FONTES E CONFIGURAÇÕES GLOBAIS */
 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;700&display=swap');
-
+html {
+    height: 100%;
+}
+body {
+    min-height: 100%;
+}
 
 * {
     box-sizing: border-box;
